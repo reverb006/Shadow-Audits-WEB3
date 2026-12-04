@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Foundry / Hardhat / Node build artifacts (if reproducing PoCs inside clone)
+out/
+cache/
+broadcast/
+artifacts/
+node_modules/
+.env
